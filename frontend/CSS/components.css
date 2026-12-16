@@ -1,0 +1,195 @@
+
+/* REUSABLE COMPONENTS */
+
+/* BUTTON EFFECTS */
+
+.btn:focus-visible,
+.nav-links a:focus-visible,
+.text-link:focus-visible {
+  outline: 3px solid rgba(16,185,165,.5);
+  outline-offset: 4px;
+}
+
+.btn:active {
+  transform: scale(.97);
+}
+
+/* CARD EFFECTS */
+
+.test-card,
+.package-card,
+.category-card,
+.contact-info-card,
+.service-shortcut {
+  will-change: transform;
+}
+
+.test-card:hover img,
+.package-card:hover > img {
+  transform: scale(1.025);
+}
+
+.test-card > img,
+.package-card > img {
+  transition: transform .5s ease;
+}
+
+/* FORM COMPONENTS */
+
+.form-group input:hover,
+.form-group select:hover,
+.form-group textarea:hover {
+  border-color: #b5dcd6;
+}
+
+.form-group input:disabled,
+.form-group select:disabled,
+.form-group textarea:disabled {
+  background: #edf1f4;
+  cursor: not-allowed;
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder,
+.search-form input::placeholder {
+  color: #a0adba;
+}
+
+.form-group input[type="checkbox"],
+.form-consent input[type="checkbox"] {
+  accent-color: var(--secondary-dark);
+}
+
+/* STATUS LABELS */
+
+.status-badge {
+  display: inline-flex;
+  padding: 6px 12px;
+  background: #e6f8f0;
+  color: #148458;
+  border-radius: 30px;
+  font-size: 10px;
+  font-weight: 800;
+}
+
+.status-warning {
+  background: #fff3dd;
+  color: #9b6a16;
+}
+
+.status-danger {
+  background: #ffe9e9;
+  color: #b33333;
+}
+
+/* DIVIDERS */
+
+.soft-divider {
+  height: 1px;
+  background: var(--border);
+  margin: 25px 0;
+}
+
+/* EMPTY STATE */
+
+.empty-state {
+  text-align: center;
+  padding: 55px 20px;
+  background: #f5fafb;
+  border-radius: 15px;
+}
+
+.empty-state span {
+  font-size: 45px;
+}
+
+.empty-state h3 {
+  margin: 15px 0 10px;
+}
+
+/* BADGE */
+
+.feature-badge {
+  display: inline-block;
+  padding: 7px 13px;
+  border-radius: 20px;
+  color: var(--secondary-dark);
+  background: var(--accent);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+/* TABLE */
+
+.price-table tbody tr:nth-child(even) {
+  background: #fbfdfe;
+}
+
+.price-table tbody tr:hover {
+  background: #edfaf7;
+}
+
+/* IMAGES */
+
+.image-cover {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.rounded-image {
+  border-radius: 18px;
+}
+
+.image-overlay {
+  position: relative;
+  overflow: hidden;
+  border-radius: 18px;
+}
+
+.image-overlay::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(transparent,rgba(9,45,80,.4));
+  pointer-events: none;
+}
+
+/* BOOKING AND CONTACT */
+
+.form-success {
+  padding: 16px;
+  background: #e7f8f0;
+  border: 1px solid #b8e7d0;
+  color: #187c52;
+  border-radius: 10px;
+  font-size: 13px;
+}
+
+.form-error {
+  padding: 16px;
+  background: #fff0f0;
+  border: 1px solid #f0c6c6;
+  color: #a83232;
+  border-radius: 10px;
+  font-size: 13px;
+}
+
+/* FLOATING ACTIONS */
+
+.floating-whatsapp:hover {
+  background: #078d52;
+  transform: translateY(-4px);
+}
+
+/* ACCESSIBILITY */
+
+:focus-visible {
+  outline-offset: 3px;
+}
+
+::selection {
+  background: #baf0e8;
+  color: var(--primary);
+}

@@ -1,0 +1,175 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>All Pathology Tests | SERUM DIAGNOSIS</title>
+  <meta name="description" content="Explore pathology and diagnostic laboratory tests at SERUM DIAGNOSIS.">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+
+<header class="site-header">
+  <nav class="navbar container">
+    <a href="index.html" class="brand"><span class="brand-icon">S+</span><span>SERUM <strong>DIAGNOSIS</strong><small>CARE • TRUST • ACCURACY</small></span></a>
+    <button class="menu-toggle" aria-label="Open menu">☰</button>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="tests.html" class="active">All Tests</a>
+      <a href="price-list.html">Price List</a>
+      <a href="packages.html">Packages</a>
+      <a href="contact.html">Contact</a>
+      <a href="booking.html" class="nav-cta">Book a Test ↗</a>
+    </div>
+  </nav>
+</header>
+
+<main>
+  <section class="page-hero">
+    <div class="container">
+      <span class="eyebrow">OUR DIAGNOSTIC SERVICES</span>
+      <h1>Explore All <span>Laboratory Tests.</span></h1>
+      <p>Find the diagnostic test you are looking for and explore its details.</p>
+      <div class="breadcrumb"><a href="index.html">Home</a> / All Tests</div>
+    </div>
+  </section>
+
+  <section class="section-padding">
+    <div class="container">
+      <div class="test-search-panel">
+        <div>
+          <span class="eyebrow">FIND YOUR TEST</span>
+          <h2>What test are you looking for?</h2>
+        </div>
+        <form class="search-form" action="tests.html" method="get">
+          <label for="test-search">Search Test</label>
+          <input id="test-search" type="search" name="search" placeholder="Search by test name or code...">
+          <button type="submit" class="btn btn-primary">Search Tests</button>
+        </form>
+      </div>
+
+      <div class="category-section">
+        <div class="section-heading">
+          <div><span class="eyebrow">BROWSE BY CATEGORY</span><h2>Test Categories</h2></div>
+        </div>
+        <div class="category-grid">
+          <a href="#haematology" class="category-card"><span>🩸</span><strong>Haematology</strong><small>Blood tests</small></a>
+          <a href="#biochemistry" class="category-card"><span>🧬</span><strong>Biochemistry</strong><small>Metabolic tests</small></a>
+          <a href="#serology" class="category-card"><span>🔬</span><strong>Serology</strong><small>Antibody tests</small></a>
+          <a href="#hormones" class="category-card"><span>⚕</span><strong>Hormones</strong><small>Hormonal tests</small></a>
+          <a href="#urine" class="category-card"><span>🧪</span><strong>Urine Analysis</strong><small>Urine tests</small></a>
+          <a href="#microbiology" class="category-card"><span>🦠</span><strong>Microbiology</strong><small>Culture tests</small></a>
+        </div>
+      </div>
+
+      <div class="test-list-section">
+        <div class="section-heading">
+          <div><span class="eyebrow">AVAILABLE TESTS</span><h2>Our Laboratory Tests</h2></div>
+          <span class="results-count">Explore our test catalogue</span>
+        </div>
+
+        <div class="test-grid">
+
+          <article class="test-card" id="haematology">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgxXw3gQmq1VRuUU-Z6RO_2KyjzFjbnbXGQsdbMfv-cw&s=10" alt="Complete blood count test">
+            <div class="test-card-body">
+              <span class="test-category">HAEMATOLOGY</span>
+              <h3>Complete Blood Count (CBC)</h3>
+              <p>Blood cell evaluation test.</p>
+              <div class="test-card-footer"><strong>₹ --</strong><a href="test-details.html?id=cbc">View Details ↗</a></div>
+              <a href="booking.html?test=cbc" class="btn btn-primary btn-full">Book This Test</a>
+            </div>
+          </article>
+
+          <article class="test-card" id="biochemistry">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSAf6mlevocj6DhXkivhIqFCvXrQm_KE2o_L6klAzbeXw&s=10" alt="Blood glucose test">
+            <div class="test-card-body">
+              <span class="test-category">BIOCHEMISTRY</span>
+              <h3>Blood Sugar (Fasting)</h3>
+              <p>Fasting blood glucose measurement.</p>
+              <div class="test-card-footer"><strong>₹ --</strong><a href="test-details.html?id=fbs">View Details ↗</a></div>
+              <a href="booking.html?test=fbs" class="btn btn-primary btn-full">Book This Test</a>
+            </div>
+          </article>
+
+          <article class="test-card" id="hormones">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzHhxHDjmT6AaXgnxU2xWRNNqbfWvsoTGBwBwQYafqGw&s=10" alt="Thyroid profile">
+            <div class="test-card-body">
+              <span class="test-category">HORMONES</span>
+              <h3>Thyroid Profile (T3, T4, TSH)</h3>
+              <p>Thyroid hormone evaluation.</p>
+              <div class="test-card-footer"><strong>₹ --</strong><a href="test-details.html?id=thyroid">View Details ↗</a></div>
+              <a href="booking.html?test=thyroid" class="btn btn-primary btn-full">Book This Test</a>
+            </div>
+          </article>
+
+          <article class="test-card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUjoHtzU_59T_nVcXE6-sADgtSOVRl5y059Kj2wcpBdQ&s=10" alt="Vitamin D test">
+            <div class="test-card-body">
+              <span class="test-category">BIOCHEMISTRY</span>
+              <h3>Vitamin D (25-OH)</h3>
+              <p>Measurement of vitamin D status.</p>
+              <div class="test-card-footer"><strong>₹ --</strong><a href="test-details.html?id=vitamin-d">View Details ↗</a></div>
+              <a href="booking.html?test=vitamin-d" class="btn btn-primary btn-full">Book This Test</a>
+            </div>
+          </article>
+
+          <article class="test-card" id="urine">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTuDzfSoIQBE6yg02w2OEtPCyjPTT51RnL3bkfQIY3yw&s=10" alt="Urine routine examination">
+            <div class="test-card-body">
+              <span class="test-category">URINE ANALYSIS</span>
+              <h3>Urine Routine & Microscopy</h3>
+              <p>Routine urine laboratory examination.</p>
+              <div class="test-card-footer"><strong>₹ --</strong><a href="test-details.html?id=urine-routine">View Details ↗</a></div>
+              <a href="booking.html?test=urine-routine" class="btn btn-primary btn-full">Book This Test</a>
+            </div>
+          </article>
+
+          <article class="test-card" id="serology">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTezbzgO0EcP36seHOVPToQEBqWbqRrL9Ubf5pLsIAQWw&s=10" alt="HIV screening test">
+            <div class="test-card-body">
+              <span class="test-category">SEROLOGY</span>
+              <h3>HIV 1 & 2 Screening</h3>
+              <p>Screening test as per approved laboratory protocol.</p>
+              <div class="test-card-footer"><strong>₹ --</strong><a href="test-details.html?id=hiv">View Details ↗</a></div>
+              <a href="booking.html?test=hiv" class="btn btn-primary btn-full">Book This Test</a>
+            </div>
+          </article>
+
+          <article class="test-card" id="microbiology">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT4pWa4w-qK9wRAFXrGXDGZ1TU9nYeQAGacwMz_fG-SuA&s=10" alt="Microbiology culture test">
+            <div class="test-card-body">
+              <span class="test-category">MICROBIOLOGY</span>
+              <h3>Urine Culture</h3>
+              <p>Culture examination of urine sample.</p>
+              <div class="test-card-footer"><strong>₹ --</strong><a href="test-details.html?id=urine-culture">View Details ↗</a></div>
+              <a href="booking.html?test=urine-culture" class="btn btn-primary btn-full">Book This Test</a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+
+      <div class="notice-box">
+        <strong>Important Information</strong>
+        <p>Test availability, sample requirements, preparation instructions and prices should be confirmed with the laboratory before booking. Not all tests require fasting.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div><h3>SERUM DIAGNOSIS</h3><p>Trusted diagnostic service and patient support.</p></div>
+    <div><h3>Quick Links</h3><a href="index.html">Home</a><a href="price-list.html">Price List</a><a href="packages.html">Packages</a></div>
+    <div><h3>Booking</h3><a href="booking.html">Book a Test</a><a href="contact.html">Contact Us</a></div>
+    <div><h3>Contact</h3><a href="tel:+919XXXXXXXXX">Call Us</a><a href="https://wa.me/919XXXXXXXXX">WhatsApp</a></div>
+  </div>
+  <div class="footer-bottom"><div class="container">© 2026 SERUM DIAGNOSIS. All Rights Reserved.</div></div>
+</footer>
+
+<a href="https://wa.me/919XXXXXXXXX" class="floating-whatsapp" target="_blank">WhatsApp</a>
+</body>
+</html>

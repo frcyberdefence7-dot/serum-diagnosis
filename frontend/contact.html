@@ -1,0 +1,173 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us | SERUM DIAGNOSIS</title>
+  <meta name="description" content="Contact SERUM DIAGNOSIS for pathology tests, pricing, booking and diagnostic service information.">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+
+<header class="site-header">
+  <nav class="navbar container">
+    <a href="index.html" class="brand"><span class="brand-icon">S+</span><span>SERUM <strong>DIAGNOSIS</strong><small>CARE • TRUST • ACCURACY</small></span></a>
+    <button class="menu-toggle" aria-label="Open menu">☰</button>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="tests.html">All Tests</a>
+      <a href="price-list.html">Price List</a>
+      <a href="packages.html">Packages</a>
+      <a href="contact.html" class="active">Contact</a>
+      <a href="booking.html" class="nav-cta">Book a Test ↗</a>
+    </div>
+  </nav>
+</header>
+
+<main>
+  <section class="page-hero">
+    <div class="container">
+      <span class="eyebrow">WE ARE HERE TO HELP</span>
+      <h1>Let's Talk About <span>Your Health.</span></h1>
+      <p>Have questions about tests, prices or bookings? Get in touch with our team.</p>
+      <div class="breadcrumb"><a href="index.html">Home</a> / Contact Us</div>
+    </div>
+  </section>
+
+  <section class="section-padding">
+    <div class="container">
+
+      <div class="contact-info-grid">
+        <div class="contact-info-card">
+          <span class="contact-icon">☎</span>
+          <h3>Call Our Team</h3>
+          <p>Speak with us for test and booking information.</p>
+          <a href="tel:+91 7461961289">+91 7461961289</a>
+        </div>
+
+        <div class="contact-info-card">
+          <span class="contact-icon">◉</span>
+          <h3>WhatsApp Support</h3>
+          <p>Send your test enquiry directly to our team.</p>
+          <a href="https://wa.me/+91 7461961289" target="_blank">Chat on WhatsApp ↗</a>
+        </div>
+
+        <div class="contact-info-card">
+          <span class="contact-icon">⌖</span>
+          <h3>Visit Our Lab</h3>
+          <p>Find our laboratory location and address.</p>
+          <a href="#location">View Location ↗</a>
+        </div>
+      </div>
+
+      <div class="contact-layout">
+
+        <div class="contact-form-card">
+          <span class="eyebrow">SEND AN ENQUIRY</span>
+          <h2>How Can We Help You?</h2>
+          <p>Send your enquiry and our team will get in touch with you.</p>
+
+          <form id="contactForm" action="#" method="post">
+            <div class="form-group">
+              <label for="contact-name">Your Name *</label>
+              <input type="text" id="contact-name" name="name" placeholder="Enter your full name" autocomplete="name" maxlength="100" required>
+            </div>
+
+            <div class="form-group">
+              <label for="contact-phone">Mobile Number *</label>
+              <input type="tel" id="contact-phone" name="phone" placeholder="Enter 10-digit mobile number" autocomplete="tel" pattern="[6-9][0-9]{9}" required>
+            </div>
+
+            <div class="form-group">
+              <label for="contact-email">Email Address</label>
+              <input type="email" id="contact-email" name="email" placeholder="Enter your email address">
+            </div>
+
+            <div class="form-group">
+              <label for="contact-subject">Enquiry Subject *</label>
+              <select id="contact-subject" name="subject" required>
+                <option value="">Select Subject</option>
+                <option value="Test Information">Test Information</option>
+                <option value="Test Price">Test Price</option>
+                <option value="Booking Enquiry">Booking Enquiry</option>
+                <option value="Package Information">Package Information</option>
+                <option value="Other">Other Enquiry</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="contact-message">Your Message *</label>
+              <textarea id="contact-message" name="message" rows="5" placeholder="Write your enquiry here..." maxlength="2000" required></textarea>
+            </div>
+
+            <div class="form-consent">
+              <label><input type="checkbox" name="contact_consent" required> I agree to be contacted regarding this enquiry. *</label>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full">Send Enquiry ↗</button>
+          </form>
+        </div>
+
+        <div class="contact-details">
+          <div class="contact-details-card">
+            <span class="eyebrow">SERUM DIAGNOSIS</span>
+            <h2>We Would Love to Hear From You.</h2>
+            <p>For test availability, price enquiries and appointment assistance, contact our laboratory.</p>
+
+            <div class="contact-detail-item">
+              <span>⌖</span>
+              <div><strong>Laboratory Address</strong><p>Enter your complete laboratory address here.</p></div>
+            </div>
+
+            <div class="contact-detail-item">
+              <span>☎</span>
+              <div><strong>Phone Number</strong><p>+91 7461961289</p></div>
+            </div>
+
+            <div class="contact-detail-item">
+              <span>◉</span>
+              <div><strong>WhatsApp</strong><p>Direct patient enquiry support.</p></div>
+            </div>
+
+            <div class="contact-detail-item">
+              <span>◷</span>
+              <div><strong>Working Hours</strong><p>Add your actual laboratory working hours here.</p></div>
+            </div>
+
+            <div class="contact-social-actions">
+              <a href="https://wa.me/+91 7461961289" class="btn btn-light" target="_blank">WhatsApp Now ↗</a>
+              <a href="tel:+91 7461961289" class="btn btn-outline-light">Call Now ☎</a>
+            </div>
+          </div>
+
+          <div class="map-container" id="location">
+            <div class="map-placeholder">
+              <span>⌖</span>
+              <h3>Find Our Laboratory</h3>
+              <p>Add your Google Maps location here.</p>
+              <a href="https://maps.google.com/?q=India" target="_blank" rel="noopener">Open Google Maps ↗</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div><h3>SERUM DIAGNOSIS</h3><p>Reliable diagnostic information and patient support.</p></div>
+    <div><h3>Quick Links</h3><a href="index.html">Home</a><a href="tests.html">All Tests</a></div>
+    <div><h3>Our Services</h3><a href="price-list.html">Price List</a><a href="packages.html">Packages</a></div>
+    <div><h3>Patient Support</h3><a href="booking.html">Book a Test</a><a href="contact.html">Contact Us</a></div>
+  </div>
+  <div class="footer-bottom"><div class="container">© 2026 SERUM DIAGNOSIS. All Rights Reserved.</div></div>
+</footer>
+
+<a href="https://wa.me/+91 7461961289" class="floating-whatsapp" target="_blank" aria-label="WhatsApp Contact">WhatsApp</a>
+
+</body>
+</html>

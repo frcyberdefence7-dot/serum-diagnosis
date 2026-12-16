@@ -1,0 +1,989 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="SERUM DIAGNOSIS - Trusted pathology and diagnostic laboratory.">
+  <meta name="theme-color" content="#092d50">
+
+  <title>SERUM DIAGNOSIS | Trusted Diagnostic Centre</title>
+
+  <link rel="stylesheet" href="css/style.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <script src="js/main.js" defer></script>
+
+  <style>
+    /* =====================================
+       GLOBAL RESPONSIVE SETTINGS
+    ===================================== */
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      width: 100%;
+      max-width: 100%;
+      overflow-x: clip;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      width: 100%;
+      max-width: 100%;
+      margin: 0;
+      overflow-x: clip;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+      height: auto;
+    }
+
+    a, button {
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    button, input, select, textarea {
+      max-width: 100%;
+      font: inherit;
+    }
+
+    .container {
+      width: min(100% - 40px, 1200px);
+      margin-inline: auto;
+    }
+
+    .site-header,
+    .topbar,
+    .navbar,
+    main,
+    section,
+    footer {
+      min-width: 0;
+    }
+
+    /* =====================================
+       NAVBAR
+    ===================================== */
+
+    .navbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      min-width: 0;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .brand > span:last-child {
+      min-width: 0;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+      gap: clamp(10px, 1.5vw, 24px);
+      flex-wrap: wrap;
+    }
+
+    .menu-toggle {
+      display: none;
+    }
+
+    /* =====================================
+       HERO SECTION
+    ===================================== */
+
+    .hero-grid,
+    .about-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+      align-items: center;
+      gap: clamp(24px, 5vw, 64px);
+    }
+
+    .hero-content,
+    .hero-visual,
+    .about-content,
+    .about-image {
+      min-width: 0;
+    }
+
+    .hero-content h1 {
+      font-size: clamp(2rem, 4.5vw, 4.2rem);
+      line-height: 1.12;
+      overflow-wrap: anywhere;
+    }
+
+    .hero-content p,
+    .about-content p,
+    .cta-inner p {
+      max-width: 65ch;
+    }
+
+    .hero-image img,
+    .about-image img {
+      width: 100%;
+      height: auto;
+      object-fit: cover;
+    }
+
+    /* =====================================
+       SERVICES AND CARDS
+    ===================================== */
+
+    .quick-services {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    .test-grid,
+    .package-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    .service-shortcut,
+    .test-card,
+    .package-card {
+      min-width: 0;
+    }
+
+    .test-card img {
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      object-fit: cover;
+    }
+
+    .test-card-body,
+    .package-card {
+      overflow-wrap: anywhere;
+    }
+
+    /* =====================================
+       SECTION HEADINGS
+    ===================================== */
+
+    .section-heading,
+    .cta-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .section-heading > div {
+      min-width: 0;
+    }
+
+    .hero-actions,
+    .cta-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      max-width: 100%;
+      white-space: normal;
+    }
+
+    /* =====================================
+       FOOTER
+    ===================================== */
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 28px;
+    }
+
+    .footer-grid > div {
+      min-width: 0;
+      overflow-wrap: anywhere;
+    }
+
+    .floating-card {
+      max-width: min(260px, 80%);
+    }
+
+    .floating-whatsapp {
+      max-width: calc(100vw - 24px);
+    }
+
+    /* =====================================
+       TABLET RESPONSIVE
+       900px AND BELOW
+    ===================================== */
+
+    @media (max-width: 900px) {
+
+      .container {
+        width: min(100% - 32px, 760px);
+      }
+
+      .topbar-inner {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        flex-wrap: wrap;
+      }
+
+      .navbar {
+        position: relative;
+      }
+
+      .menu-toggle {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-width: 44px;
+        min-height: 44px;
+        cursor: pointer;
+      }
+
+      .nav-links {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 4px;
+        padding: 12px 0 16px;
+      }
+
+      .nav-links.open,
+      .nav-links.active {
+        display: flex;
+      }
+
+      .nav-links a {
+        display: block;
+        width: 100%;
+        padding: 12px 14px;
+      }
+
+      .hero-grid,
+      .about-grid {
+        grid-template-columns: minmax(0, 1fr);
+      }
+
+      .hero-visual {
+        width: 100%;
+        max-width: 680px;
+        margin-inline: auto;
+      }
+
+      .quick-services {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .test-grid,
+      .package-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .footer-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .section-heading,
+      .cta-inner {
+        align-items: flex-start;
+        flex-direction: column;
+      }
+    }
+
+    /* =====================================
+       MOBILE RESPONSIVE
+       600px AND BELOW
+    ===================================== */
+
+    @media (max-width: 600px) {
+
+      .container {
+        width: min(100% - 28px, 520px);
+      }
+
+      .topbar-inner {
+        align-items: flex-start;
+      }
+
+      .topbar-links {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px 14px;
+      }
+
+      .brand {
+        gap: 8px;
+        font-size: 0.92rem;
+      }
+
+      .brand small {
+        display: block;
+        font-size: 0.62rem;
+      }
+
+      .hero-section,
+      .section-padding,
+      .about-section {
+        padding-block: 42px;
+      }
+
+      .hero-content h1 {
+        font-size: clamp(2rem, 9vw, 3rem);
+      }
+
+      .hero-actions,
+      .cta-actions {
+        width: 100%;
+      }
+
+      .hero-actions .btn,
+      .cta-actions .btn {
+        flex: 1 1 100%;
+        width: 100%;
+      }
+
+      .hero-trust {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 10px;
+      }
+
+      .hero-trust > div {
+        min-width: 0;
+      }
+
+      .floating-card {
+        position: static;
+        width: 100%;
+        max-width: none;
+        margin-top: 10px;
+      }
+
+      .quick-services,
+      .test-grid,
+      .package-grid,
+      .footer-grid {
+        grid-template-columns: minmax(0, 1fr);
+      }
+
+      .service-shortcut {
+        width: 100%;
+      }
+
+      .section-heading h2,
+      .about-content h2,
+      .cta-inner h2 {
+        font-size: clamp(1.55rem, 7vw, 2.2rem);
+        line-height: 1.2;
+      }
+
+      .test-card img {
+        aspect-ratio: 16 / 9;
+      }
+
+      .test-card-footer {
+        gap: 10px;
+        flex-wrap: wrap;
+      }
+
+      .test-card-footer a {
+        overflow-wrap: anywhere;
+      }
+
+      .package-card .btn {
+        width: 100%;
+      }
+
+      .cta-inner {
+        gap: 18px;
+      }
+
+      .footer-grid {
+        gap: 22px;
+      }
+
+      .footer-bottom .container {
+        text-align: center;
+      }
+    }
+
+    /* =====================================
+       EXTRA SMALL MOBILE
+       360px AND BELOW
+    ===================================== */
+
+    @media (max-width: 360px) {
+
+      .container {
+        width: calc(100% - 22px);
+      }
+
+      .brand {
+        font-size: 0.82rem;
+      }
+
+      .hero-content h1 {
+        font-size: 1.85rem;
+      }
+
+      .hero-trust {
+        grid-template-columns: 1fr;
+      }
+
+      .topbar {
+        font-size: 0.78rem;
+      }
+    }
+
+    /* =====================================
+       REDUCED MOTION ACCESSIBILITY
+    ===================================== */
+
+    @media (prefers-reduced-motion: reduce) {
+
+      html {
+        scroll-behavior: auto;
+      }
+
+      *,
+      *::before,
+      *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header class="site-header">
+
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <span>Trusted Diagnostic & Pathology Centre</span>
+
+      <div class="topbar-links">
+        <a href="tel:+91 7461961289">Call Us</a>
+        <a href="https://wa.me/+91 7461961289" target="_blank">WhatsApp Support</a>
+      </div>
+    </div>
+  </div>
+
+  <nav class="navbar container">
+
+    <a href="index.html" class="brand">
+      <span class="brand-icon">S+</span>
+      <span>
+        SERUM <strong>DIAGNOSIS</strong>
+        <small>CARE • TRUST • ACCURACY</small>
+      </span>
+    </a>
+
+    <button
+      class="menu-toggle"
+      type="button"
+      aria-label="Toggle navigation menu"
+      aria-expanded="false"
+      aria-controls="primary-navigation">
+      ☰
+    </button>
+
+    <div class="nav-links" id="primary-navigation">
+      <a href="index.html" class="active">Home</a>
+      <a href="tests.html">All Tests</a>
+      <a href="price-list.html">Price List</a>
+      <a href="packages.html">Packages</a>
+      <a href="contact.html">Contact</a>
+      <a href="booking.html" class="nav-cta">Book a Test ↗</a>
+    </div>
+
+  </nav>
+</header>
+
+<main>
+
+  <!-- HERO SECTION -->
+
+  <section class="hero-section">
+
+    <div class="container hero-grid">
+
+      <div class="hero-content">
+
+        <span class="eyebrow">✦ YOUR HEALTH, OUR PRIORITY</span>
+
+        <h1>
+          Better Health Begins With
+          <span>Better Diagnosis.</span>
+        </h1>
+
+        <p>
+          Reliable pathology testing, accurate diagnostic services
+          and caring support. Your health deserves attention you can trust.
+        </p>
+
+        <div class="hero-actions">
+          <a href="booking.html" class="btn btn-primary">
+            Book Your Test ↗
+          </a>
+
+          <a href="tests.html" class="btn btn-outline">
+            Explore All Tests
+          </a>
+        </div>
+
+        <div class="hero-trust">
+          <div>
+            <strong>01</strong>
+            <span>Patient First</span>
+          </div>
+
+          <div>
+            <strong>02</strong>
+            <span>Quality Testing</span>
+          </div>
+
+          <div>
+            <strong>03</strong>
+            <span>Trusted Care</span>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="hero-visual">
+
+        <div class="hero-image">
+          <img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-Ab5lsIkV3M-BufGWolyBQopf9nQjM9iJC8aFAN-Yfg&s=10"
+            alt="Modern pathology laboratory">
+        </div>
+
+        <div class="floating-card floating-card-one">
+          <span>✦</span>
+          <div>
+            <strong>Quality Care</strong>
+            <small>Patient-focused service</small>
+          </div>
+        </div>
+
+        <div class="floating-card floating-card-two">
+          <span>♥</span>
+          <div>
+            <strong>Your Health Matters</strong>
+            <small>Here for your wellness</small>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- QUICK SERVICES -->
+
+  <section class="quick-services container">
+
+    <a href="tests.html" class="service-shortcut">
+      <span>🧪</span>
+      <div>
+        <strong>All Laboratory Tests</strong>
+        <small>Explore diagnostic tests</small>
+      </div>
+    </a>
+
+    <a href="price-list.html" class="service-shortcut">
+      <span>₹</span>
+      <div>
+        <strong>Test Price List</strong>
+        <small>Transparent pricing</small>
+      </div>
+    </a>
+
+    <a href="packages.html" class="service-shortcut">
+      <span>♡</span>
+      <div>
+        <strong>Health Packages</strong>
+        <small>Explore checkups</small>
+      </div>
+    </a>
+
+    <a href="booking.html" class="service-shortcut">
+      <span>▣</span>
+      <div>
+        <strong>Book Appointment</strong>
+        <small>Quick booking request</small>
+      </div>
+    </a>
+
+  </section>
+
+  <!-- POPULAR TESTS -->
+
+  <section class="section-padding">
+
+    <div class="container">
+
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">OUR DIAGNOSTIC SERVICES</span>
+          <h2>Popular Laboratory Tests</h2>
+          <p>Explore some commonly requested diagnostic tests.</p>
+        </div>
+
+        <a href="tests.html" class="text-link">
+          View All Tests ↗
+        </a>
+      </div>
+
+      <div class="test-grid">
+
+        <article class="test-card">
+
+          <img
+            loading="lazy"
+            decoding="async"
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJbec9tlYYVxB08KTYiVvJFTlu6uGMG7reIC7WjieeRw&s=10"
+            alt="CBC blood test">
+
+          <div class="test-card-body">
+            <span class="test-category">HAEMATOLOGY</span>
+
+            <h3>Complete Blood Count (CBC)</h3>
+
+            <p>
+              A blood test used to evaluate different blood cells.
+            </p>
+
+            <div class="test-card-footer">
+              <span class="test-price">₹ 250</span>
+              <a href="test-details.html?id=cbc">View Details ↗</a>
+            </div>
+          </div>
+
+        </article>
+
+        <article class="test-card">
+
+          <img
+            loading="lazy"
+            decoding="async"
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSIssKpVMOSUTQPQllZC95dWPDx-2Br5dAuneHyWWTVuA&s=10"
+            alt="Blood glucose test">
+
+          <div class="test-card-body">
+            <span class="test-category">BIOCHEMISTRY</span>
+
+            <h3>Blood Sugar Test</h3>
+
+            <p>
+              Testing of glucose levels in a blood sample.
+            </p>
+
+            <div class="test-card-footer">
+              <span class="test-price">₹ 100</span>
+              <a href="test-details.html?id=glucose">View Details ↗</a>
+            </div>
+          </div>
+
+        </article>
+
+        <article class="test-card">
+
+          <img
+            loading="lazy"
+            decoding="async"
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjelXfGTZt3-hqfuN41oCjOcK0UmSlF4dlbKiOapZV6A&s=10"
+            alt="Thyroid profile test">
+
+          <div class="test-card-body">
+            <span class="test-category">HORMONES</span>
+
+            <h3>Thyroid Profile</h3>
+
+            <p>
+              Laboratory evaluation of thyroid hormones.
+            </p>
+
+            <div class="test-card-footer">
+              <span class="test-price">₹ 800</span>
+              <a href="test-details.html?id=thyroid">View Details ↗</a>
+            </div>
+          </div>
+
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT SECTION -->
+
+  <section class="about-section">
+
+    <div class="container about-grid">
+
+      <div class="about-image">
+
+        <img
+          loading="lazy"
+          decoding="async"
+          src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJGQHnGOASDELluQ5Jlk1gfloDwc7_Fu2cDrHqTS5CDA&s=10"
+          alt="Diagnostic laboratory team">
+
+        <div class="image-caption">
+          <strong>Care With Confidence</strong>
+          <span>Focused on reliable diagnostic services</span>
+        </div>
+
+      </div>
+
+      <div class="about-content">
+
+        <span class="eyebrow">ABOUT SERUM DIAGNOSIS</span>
+
+        <h2>Every Test Matters. Every Patient Matters.</h2>
+
+        <p>
+          We aim to make diagnostic services accessible through a
+          patient-friendly experience, transparent test information
+          and convenient appointment requests.
+        </p>
+
+        <ul class="check-list">
+          <li>Patient-focused diagnostic services</li>
+          <li>Clear test information and pricing</li>
+          <li>Convenient booking assistance</li>
+          <li>Friendly customer support</li>
+        </ul>
+
+        <a href="contact.html" class="btn btn-primary">
+          Know More About Us ↗
+        </a>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- HEALTH PACKAGES -->
+
+  <section class="section-padding">
+
+    <div class="container">
+
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">HEALTH CHECKUP</span>
+          <h2>Health Packages For You</h2>
+          <p>Explore available health checkup packages.</p>
+        </div>
+
+        <a href="packages.html" class="text-link">
+          All Packages ↗
+        </a>
+      </div>
+
+      <div class="package-grid">
+
+        <article class="package-card">
+          <span class="package-tag">BASIC</span>
+          <h3>Basic Health Checkup</h3>
+          <p>Selected routine laboratory tests.</p>
+          <strong class="package-price">₹ 500</strong>
+          <a href="booking.html?package=basic" class="btn btn-primary">
+            Book Package
+          </a>
+        </article>
+
+        <article class="package-card featured-package">
+          <span class="package-tag">POPULAR</span>
+          <h3>Full Body Checkup</h3>
+          <p>Explore a broader health screening package.</p>
+          <strong class="package-price">₹ 3500</strong>
+          <a href="booking.html?package=full-body" class="btn btn-primary">
+            Book Package
+          </a>
+        </article>
+
+        <article class="package-card">
+          <span class="package-tag">WELLNESS</span>
+          <h3>Advanced Health Checkup</h3>
+          <p>Explore additional diagnostic screening options.</p>
+          <strong class="package-price">₹ 7000</strong>
+          <a href="booking.html?package=advanced" class="btn btn-primary">
+            Book Package
+          </a>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT CTA -->
+
+  <section class="cta-section">
+
+    <div class="container cta-inner">
+
+      <div>
+        <span class="eyebrow">NEED HELP WITH A TEST?</span>
+
+        <h2>Your Health Journey Starts Here.</h2>
+
+        <p>
+          Contact our team for test information and booking assistance.
+        </p>
+      </div>
+
+      <div class="cta-actions">
+
+        <a
+          href="https://wa.me/+91 7461961289"
+          class="btn btn-light"
+          target="_blank">
+          WhatsApp Us ↗
+        </a>
+
+        <a
+          href="tel:+91 7461961289"
+          class="btn btn-outline-light">
+          Call Now ☎
+        </a>
+
+      </div>
+
+    </div>
+  </section>
+
+</main>
+
+<!-- FOOTER -->
+
+<footer class="site-footer">
+
+  <div class="container footer-grid">
+
+    <div>
+      <a href="index.html" class="brand footer-brand">
+        <span class="brand-icon">S+</span>
+        <span>
+          SERUM <strong>DIAGNOSIS</strong>
+          <small>CARE • TRUST • ACCURACY</small>
+        </span>
+      </a>
+
+      <p>
+        Diagnostic information and patient-friendly booking assistance.
+      </p>
+    </div>
+
+    <div>
+      <h3>Quick Links</h3>
+      <a href="tests.html">All Tests</a>
+      <a href="price-list.html">Price List</a>
+      <a href="packages.html">Packages</a>
+    </div>
+
+    <div>
+      <h3>Information</h3>
+      <a href="booking.html">Book a Test</a>
+      <a href="contact.html">Contact Us</a>
+    </div>
+
+    <div>
+      <h3>Get In Touch</h3>
+      <a href="tel:+91 7461961289">+917461961289</a>
+      <a href="https://wa.me/+91 7461961289">WhatsApp</a>
+      <p>Address: Add your laboratory address</p>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <div class="container">
+      © 2026 SERUM DIAGNOSIS. All Rights Reserved.
+    </div>
+  </div>
+
+</footer>
+
+<!-- FLOATING WHATSAPP -->
+
+<a
+  href="https://wa.me/+91 7461961289"
+  class="floating-whatsapp"
+  target="_blank"
+  aria-label="Chat on WhatsApp">
+  WhatsApp
+</a>
+
+<!-- RESPONSIVE MOBILE MENU -->
+
+<script>
+  document.addEventListener("DOMContentLoaded", function () {
+
+    const menuButton = document.querySelector(".menu-toggle");
+    const navLinks = document.querySelector(".nav-links");
+
+    if (menuButton && navLinks) {
+
+      menuButton.addEventListener("click", function () {
+
+        const isOpen = navLinks.classList.toggle("open");
+
+        menuButton.setAttribute(
+          "aria-expanded",
+          isOpen ? "true" : "false"
+        );
+
+        menuButton.innerHTML = isOpen ? "&times;" : "☰";
+
+      });
+
+      navLinks.querySelectorAll("a").forEach(function (link) {
+
+        link.addEventListener("click", function () {
+
+          navLinks.classList.remove("open");
+
+          menuButton.setAttribute("aria-expanded", "false");
+
+          menuButton.innerHTML = "☰";
+
+        });
+
+      });
+
+    }
+
+  });
+</script>
+
+</body>
+</html>
